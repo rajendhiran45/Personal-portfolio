@@ -721,7 +721,7 @@ nav .resume {
   .menu {
     display: block;
     position: absolute;
-    right: 100px;
+    right: 24px;
   }
   .menu + nav {
     gap: 0;
@@ -737,7 +737,7 @@ nav .resume {
     padding: 0 20px;
   }
   .menu {
-    right: 83px;
+    right: 20px;
   }
   .hero {
     min-height: auto;
