@@ -1,4 +1,9 @@
 @media (max-width: 850px) {
+
+  .nav nav a {
+    display: none;
+  }
+
   .nav nav.open {
     position: absolute;
     top: 74px;
@@ -12,18 +17,20 @@
     border-bottom: 1px solid var(--line);
     padding: 10px 24px 18px;
   }
-  .nav nav a {
-  display: none;
+
+  .nav nav.open a {
+    display: block;
+    padding: 12px 0;
   }
-  .nav nav.open .resume {
-    margin-top: 5px;
-    text-align: center;
-  }
+
 }
+
 @media (max-width: 560px) {
+
   .nav nav.open {
     top: 65px;
     padding-left: 20px;
     padding-right: 20px;
   }
+
 }
