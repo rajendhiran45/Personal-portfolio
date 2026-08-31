@@ -1,372 +1,329 @@
-﻿<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rajendhiran | Portfolio</title>
-  <meta
-    name="description"
-    content="Portfolio of Rajendhiran, an ECE student and aspiring software developer focused on Python, AI, and practical projects."
-  >
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  >
-  <link rel="icon" href="assets/favicon.ico">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="site-bg" aria-hidden="true">
-    <span class="orb orb-one"></span>
-    <span class="orb orb-two"></span>
-  </div>
-
-  <div class="page-shell">
-    <header class="site-header glass-panel">
-      <a class="brand" href="#home">
-        <span class="brand-mark"></span>
-        <span>Rajendhiran</span>
-      </a>
-
-      <nav class="nav" aria-label="Primary navigation">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Rajendhiran — ECE student and software developer building practical products with Python, data and the web."
+    />
+    <meta property="og:title" content="Rajendhiran — Software Developer" />
+    <meta
+      property="og:description"
+      content="Selected work in Python, web development, data and AI."
+    />
+    <title>Rajendhiran — Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="menu.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="logo" href="#top">RAJENDHIRAN<span>.</span></a
+      ><button class="menu" aria-label="Open navigation" aria-expanded="false">
+        Menu
+      </button>
+      <nav>
         <a href="#about">About</a>
-        <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Experience</a>
+        <a href="#experience">Education</a>
         <a href="#contact">Contact</a>
+        <a class="resume" href="assets/Rajendhiran-Resume.pdf" download>Resume <i>↗</i></a>
       </nav>
     </header>
-
-    <main>
-      <section class="hero section reveal" id="home">
-        <div class="hero-copy">
-          <p class="eyebrow">ECE Student | Python &amp; AI Learner | Developer in Progress</p>
-          <h1>Rajendhiran S</h1>
-          <p class="hero-text">
-            I am Rajendhiran, an ECE student focused on Python, AI, and developer skills that turn curiosity into useful, real-world projects.
+    <main id="top">
+      <section class="hero container">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Hello, I’m</p>
+          <h1>Rajendhiran S<span>.</span></h1>
+          <h2>Building software. Solving problems. Growing every day.</h2>
+          <p class="intro">
+            I’m an aspiring software developer with a strong focus on application development and problem solving. 
+            My approach is simple: learn by building, build with purpose, 
+            and keep improving until the solution is better than where I started.
           </p>
-
-          <div class="hero-metrics">
-            <div class="metric glass-panel">
-              <strong>6+</strong>
-              <span>Hands-on projects</span>
-            </div>
-            <div class="metric glass-panel">
-              <strong>Python</strong>
-              <span>Core learning focus</span>
-            </div>
-            <div class="metric glass-panel">
-              <strong>AI Path</strong>
-              <span>Growing every project</span>
-            </div>
+          <div class="actions">
+            <a class="button primary" href="#projects">View My Work <b>→</b></a
+            ><a class="button secondary" href="assets/Rajendhiran-Resume.pdf"
+              >Download Resume <b>↓</b></a
+            >
           </div>
-
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Explore My Work</a>
-            <a class="button button-secondary" href="assets/Rajendhiran-Resume.pdf" download target="_blank">Download Resume</a>
+          <div class="socials">
+            <a href="https://github.com/rajendhiran45">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/rajendhiran/">LinkedIn ↗</a>
+            <a href="mailto:rajendhiranece@gmail.com">Email ↗</a>
           </div>
         </div>
-
-        <div class="hero-visual reveal-delay">
-          <div class="photo-wrap glass-panel">
-            <div class="photo-ring"></div>
-            <div class="photo-frame">
-              <img src="assets/Raj-crop.png" alt="Profile placeholder for Rajendhiran">
-            </div>
-            <div class="photo-card glass-panel">
-              <span class="status-dot"></span>
-              <div>
-                <strong>Open to learning</strong>
-                <small>Projects, internships, and collaboration</small>
-              </div>
-            </div>
+        <div class="hero-visual reveal delay">
+          <div class="portrait-wrap">
+            <span class="corner c1"></span><span class="corner c2"></span
+            ><img
+              src="assets/portrait.png"
+              alt="Professional portrait of Rajendhiran"
+            />
           </div>
-        </div>
-      </section>
-
-      <section class="section reveal" id="about">
-        <div class="section-heading">
-          <p class="section-label">About</p>
-          <h2>A learner with an engineering mindset</h2>
-          <p class="section-intro">
-            I combine ECE fundamentals with a strong interest in software, using each project to sharpen logic, creativity, and problem-solving.
-          </p>
-        </div>
-
-        <div class="about-layout">
-          <article class="card glass-panel about-card">
-            <p>
-              I am building my path as a developer by focusing on Python, data-driven thinking, and AI fundamentals. What makes me different is consistency: I learn by creating, improve by experimenting, and treat every project as a step toward meaningful technical work.
-            </p>
-          </article>
-
-          <aside class="about-points">
-            <div class="mini-card glass-panel">
-              <strong>Focused</strong>
-              <span>Learning software with clear direction and discipline.</span>
-            </div>
-            <div class="mini-card glass-panel">
-              <strong>Curious</strong>
-              <span>Exploring AI, data, and practical applications step by step.</span>
-            </div>
-            <div class="mini-card glass-panel">
-              <strong>Builder</strong>
-              <span>Turning concepts into projects that demonstrate progress.</span>
-            </div>
+          <aside class="identity">
+            <footer><em></em> Available for opportunities</footer>
           </aside>
         </div>
       </section>
-
-      <section class="section reveal" id="skills">
-        <div class="section-heading">
-          <p class="section-label">Skills</p>
-          <h2>Tools I use and areas I am growing</h2>
-          <p class="section-intro">
-            My current toolkit is centered on practical development, data handling, and building a strong base for AI-driven projects.
-          </p>
-        </div>
-
-        <div class="skills-grid">
-          <article class="skill-card glass-panel">
-            <h3>Programming</h3>
-            <div class="badge-group">
-              <span class="badge">Python</span>
-            </div>
-          </article>
-
-          <article class="skill-card glass-panel">
-            <h3>Web Development</h3>
-            <div class="badge-group">
-              <span class="badge">HTML</span>
-              <span class="badge">CSS</span>
-              <span class="badge">JavaScript</span>
-            </div>
-          </article>
-
-          <article class="skill-card glass-panel">
-            <h3>Databases</h3>
-            <div class="badge-group">
-              <span class="badge">MySQL</span>
-            </div>
-          </article>
-
-          <article class="skill-card glass-panel">
-            <h3>Tools</h3>
-            <div class="badge-group">
-              <span class="badge">GitHub</span>
-              <span class="badge">Streamlit</span>
-              <span class="badge">Excel</span>
-              <span class="badge">VS Code</span>
-            </div>
-          </article>
-
-          <article class="skill-card glass-panel skill-card-wide">
-            <h3>Currently Learning</h3>
-            <div class="badge-group">
-              <span class="badge">Artificial Intelligence</span>
-              <span class="badge">Data Analysis</span>
-              <span class="badge">Project Building</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal" id="projects">
-        <div class="section-heading">
-          <p class="section-label">Projects</p>
-          <h2>Selected work that shows my progress</h2>
-          <p class="section-intro">
-            These projects reflect how I approach learning: build something useful, refine the details, and keep raising the standard with every version.
-          </p>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card glass-panel">
-            <div class="project-header">
-              <span class="project-tag">Analytics</span>
-              <h3>Student Performance Analytics System</h3>
-            </div>
-            <p class="project-description">
-              Developed a Python-based analytics app to evaluate marks, generate grades, and present class-wise insights through a clean Streamlit interface.
-            </p>
-            <div class="project-meta">
-              <span>Python</span>
-              <span>Pandas</span>
-              <span>Streamlit</span>
-              <span>CSV</span>
-            </div>
-            <div class="project-actions">
-              <a class="button button-primary" href="https://github.com/rajendhiran45/Student-Performance-Analytics-System.git" target="_blank" rel="noreferrer">GitHub</a>
-              <a class="button button-secondary" href="https://student-performance-analytics-system-rajendhiran.streamlit.app/" target="_blank" rel="noreferrer">Live Demo</a>
-            </div>
-          </article>
-
-          <article class="project-card glass-panel">
-            <div class="project-header">
-              <span class="project-tag">Automation</span>
-              <h3>Excel Sales Automation Tool</h3>
-            </div>
-            <p class="project-description">
-              Built a sales analytics app that converts raw Excel data into dashboards, insights, and downloadable reports for faster business understanding.
-            </p>
-            <div class="project-meta">
-              <span>Python</span>
-              <span>Pandas</span>
-              <span>Streamlit</span>
-              <span>OpenPyXL</span>
-            </div>
-            <div class="project-actions">
-              <a class="button button-primary" href="https://github.com/rajendhiran45/Excel-Sales-Automation-Tool.git" target="_blank" rel="noreferrer">GitHub</a>
-              <a class="button button-secondary" href="https://excel-sales-automation-tool.streamlit.app" target="_blank" rel="noreferrer">Live Demo</a>
-            </div>
-          </article>
-
-          <article class="project-card glass-panel">
-            <div class="project-header">
-              <span class="project-tag">Machine Learning</span>
-              <h3>Titanic Survival Predictor</h3>
-            </div>
-            <p class="project-description">
-              Created a machine learning web app that predicts Titanic passenger survival using an interactive input flow and a trained classification model.
-            </p>
-            <div class="project-meta">
-              <span>Python</span>
-              <span>Scikit-learn</span>
-              <span>Streamlit</span>
-              <span>Matplotlib</span>
-            </div>
-            <div class="project-actions">
-              <a class="button button-primary" href="https://github.com/rajendhiran45/titanic-survival-predictor.git" target="_blank" rel="noreferrer">GitHub</a>
-              <a class="button button-secondary" href="https://titanic-survival-predictor-ai.streamlit.app/" target="_blank" rel="noreferrer">Live Demo</a>
-            </div>
-          </article>
-
-          <article class="project-card glass-panel">
-            <div class="project-header">
-              <span class="project-tag">Web App</span>
-              <h3>Shift My Mood</h3>
-            </div>
-            <p class="project-description">
-              Designed a mood-based quote generator that responds to user emotion with personalized content using Flask, JavaScript, and API-driven interaction.
-            </p>
-            <div class="project-meta">
-              <span>Flask</span>
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-            </div>
-            <div class="project-actions">
-              <a class="button button-primary" href="https://github.com/rajendhiran45/Shift-My-Mind.git" target="_blank" rel="noreferrer">GitHub</a>
-              <a class="button button-secondary" href="https://shift-my-mind-mood-based-quote-generator.onrender.com" target="_blank" rel="noreferrer">Live Demo</a>
-            </div>
-          </article>
-
-          <article class="project-card glass-panel">
-            <div class="project-header">
-              <span class="project-tag">Frontend</span>
-              <h3>Password Generator</h3>
-            </div>
-            <p class="project-description">
-              Built a lightweight password generator with secure random creation, copy-to-clipboard support, and a simple interface for daily use.
-            </p>
-            <div class="project-meta">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-            </div>
-            <div class="project-actions">
-              <a class="button button-primary" href="https://github.com/rajendhiran45/Password-Generator.git" target="_blank" rel="noreferrer">GitHub</a>
-              <span class="button button-disabled">Demo Soon</span>
-            </div>
-          </article>
-
-          <article class="project-card glass-panel">
-            <div class="project-header">
-              <span class="project-tag">Excel</span>
-              <h3>Expense and Budget Tracker</h3>
-            </div>
-            <p class="project-description">
-              Developed an Excel-based expense analyzer to track spending, organize monthly summaries, and support smarter personal budgeting decisions.
-            </p>
-            <div class="project-meta">
-              <span>Excel</span>
-              <span>Data Analysis</span>
-              <span>Visualization</span>
-            </div>
-            <div class="project-actions">
-              <a class="button button-primary" href="https://github.com/rajendhiran45/Personal-Expense-and-Budget-Analyzer-2026.git" target="_blank" rel="noreferrer">GitHub</a>
-              <span class="button button-disabled">Demo Soon</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal" id="contact">
-        <div class="section-heading">
-          <p class="section-label">Contact</p>
-          <h2>Let&apos;s connect and build something meaningful</h2>
-          <p class="section-intro">
-            If you want to collaborate, discuss ideas, or just say hello, these are the best places to reach me.
-          </p>
-        </div>
-
-        <div class="contact-layout glass-panel">
-          <div class="contact-copy">
-            <span class="contact-kicker">Available for growth opportunities</span>
-            <h3>Open to projects, internships, and learning-focused collaborations.</h3>
+      <section id="projects" class="projects container section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Featured projects</p>
+            <h2>Things I’ve built.</h2>
             <p>
-              I am actively improving my software skills and would love to connect with people who value curiosity, consistency, and practical problem-solving.
+              Selected projects where I’ve turned ideas into working
+              applications.
             </p>
           </div>
-
-          <div class="contact-grid">
-            <a class="contact-item" href="mailto:rajendhiranece@gmail.com">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none">
-                  <path d="M4 6H20V18H4V6Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
-                  <path d="M4 8L12 13L20 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+          <a class="text-link" href="#contact">View all projects <b>→</b></a>
+        </div>
+        <div class="project-grid">
+          <article class="project reveal">
+            <div class="screen billing">
+              <div class="screenbar"><i></i><i></i><i></i></div>
+              <div class="dash">
+                <aside>
+                  BRAND<br /><span>Overview</span><span>Invoices</span
+                  ><span>Products</span>
+                </aside>
+                <div>
+                  <small>Overview</small>
+                  <div class="metric-row">
+                    <b>₹ 84,560</b><b>128</b><b>₹ 14,230</b>
+                  </div>
+                  <div class="chart">
+                    <i></i><i></i><i></i><i></i><i></i><i></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="num">01 / 03</p>
+              <h3>Billing Management System</h3>
+              <p>
+                Full-stack web application for product management, billing, GST
+                calculation, inventory handling and invoice generation.
+              </p>
+              <div class="tags">
+                <span>Python</span><span>Flask</span><span>MySQL</span
+                ><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://billing-system-4ho4.onrender.com/">View Project <b>→</b></a>
+                <a href="https://github.com/rajendhiran45/billing-system-flask">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+          <article class="project reveal delay">
+            <div class="screen analytics">
+              <div class="screenbar"><i></i><i></i><i></i></div>
+              <div class="analytic-top">
+                <b>Student Performance</b><span>2026 ⌄</span>
+              </div>
+              <div class="analytics-content">
+                <div class="donut"></div>
+                <div class="bars">
+                  <i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+              </div>
+              <div class="table-lines"><i></i><i></i><i></i></div>
+            </div>
+            <div class="project-body">
+              <p class="num">02 / 03</p>
+              <h3>Student Performance Analytics</h3>
+              <p>
+                Interactive analytics dashboard for exploring student
+                performance data and identifying academic trends.
+              </p>
+              <div class="tags">
+                <span>Python</span><span>Pandas</span><span>Streamlit</span
+                ><span>Matplotlib</span>
+              </div>
+              <div class="project-links">
+                <a href="https://student-performance-analytics-system-rajendhiran.streamlit.app/">View Project <b>→</b></a>
+                <a href="https://github.com/rajendhiran45/Student-Performance-Analytics-System">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+          <article class="project reveal delay2">
+            <div class="screen sales">
+              <div class="screenbar"><i></i><i></i><i></i></div>
+              <div class="sales-head">
+                <b>Sales Overview</b><span>Export report</span>
+              </div>
+              <div class="sales-metrics">
+                <b>₹ 2.4L<small>Total sales</small></b
+                ><b>+24%<small>Growth</small></b>
+              </div>
+              <div class="line-chart">
+                <svg viewBox="0 0 300 90" aria-hidden="true">
+                  <path
+                    d="M0,73 C25,62 33,70 55,47 S83,50 105,38 S145,52 168,29 S198,41 223,18 S263,26 300,5"
+                  />
                 </svg>
-              </span>
-              <span>
-                <strong>Email</strong>
-                <small>rajendhiranece@gmail.com</small>
-              </span>
-            </a>
-
-            <a class="contact-item" href="https://github.com/rajendhiran45" target="_blank" rel="noreferrer">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none">
-                  <path d="M9 18C5 19.2 5 16 3.5 15.5M14.5 21V17.5C14.54 16.99 14.47 16.47 14.3 15.99C14.13 15.51 13.87 15.07 13.52 14.69C16.86 14.32 20.36 13.05 20.36 7.24C20.36 5.75 19.83 4.32 18.88 3.2C19.33 2.01 19.3 0.7 18.8 0C18.8 0 17.62 -0.37 14.5 1.74C12.21 1.12 9.79 1.12 7.5 1.74C4.38 -0.37 3.2 0 3.2 0C2.7 0.7 2.67 2.01 3.12 3.2C2.17 4.32 1.64 5.75 1.64 7.24C1.64 13.04 5.14 14.32 8.48 14.69C8.13 15.07 7.87 15.51 7.7 15.99C7.53 16.47 7.46 16.99 7.5 17.5V21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
-              </span>
-              <span>
-                <strong>GitHub</strong>
-                <small>github.com/rajendhiran45</small>
-              </span>
-            </a>
-
-            <a class="contact-item" href="https://www.linkedin.com/in/rajendhiran/" target="_blank" rel="noreferrer">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none">
-                  <path d="M16 8A6 6 0 0 1 22 14V21H18V14A2 2 0 0 0 14 14V21H10V9H14V10.8C14.63 9.7 15.55 8.96 16 8Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
-                  <path d="M6 9H2V21H6V9Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
-                  <path d="M4 5.5C5.10457 5.5 6 4.60457 6 3.5C6 2.39543 5.10457 1.5 4 1.5C2.89543 1.5 2 2.39543 2 3.5C2 4.60457 2.89543 5.5 4 5.5Z" stroke="currentColor" stroke-width="1.8"></path>
-                </svg>
-              </span>
-              <span>
-                <strong>LinkedIn</strong>
-                <small>linkedin.com/in/rajendhiran</small>
-              </span>
-            </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="num">03 / 03</p>
+              <h3>Excel Sales Automation Tool</h3>
+              <p>
+                Streamlit application that processes sales data, generates
+                reports and visualizes business insights.
+              </p>
+              <div class="tags">
+                <span>Python</span><span>Pandas</span><span>Streamlit</span
+                ><span>Excel</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/rajendhiran45/Excel-Sales-Automation-Tool">View Project <b>→</b></a>
+                <a href="https://github.com/rajendhiran45/Excel-Sales-Automation-Tool">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="about" class="about container section reveal">
+        <div>
+          <p class="eyebrow">About me</p>
+          <h2>A little bit<br />about me.</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            I’m an aspiring software developer who enjoys turning ideas into practical, 
+            working applications. I like taking a problem, breaking it down, 
+            and figuring out how to build a solution that actually works.
+          </p>
+          <p>
+            I’m constantly learning through hands-on projects, exploring new technologies, 
+            and improving the way I write and think about software. 
+            For me, every project is an opportunity to understand something deeper and build something better.
+          </p>
+          <a class="text-link" href="#contact">Let’s work together <b>→</b></a>
+        </div>
+      </section>
+      <section id="skills" class="skills container section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Toolkit</p>
+            <h2>Technologies I use.</h2>
+          </div>
+        </div>
+        <div class="skill-grid">
+          <div class="skill reveal">
+            <p>01</p>
+            <h3>Languages</h3>
+            <span>Python</span><span>JavaScript</span><span>SQL</span>
+          </div>
+          <div class="skill reveal delay">
+            <p>02</p>
+            <h3>Web Development</h3>
+            <span>HTML</span><span>CSS</span><span>Flask</span>
+          </div>
+          <div class="skill reveal">
+            <p>04</p>
+            <h3>Tools</h3>
+            <span>Git</span><span>GitHub</span><span>Linux</span
+            ><span>VS Code</span>
+          </div>
+          <div class="skill reveal delay2">
+            <p>03</p>
+            <h3>Data & Machine Learning</h3>
+            <span>Pandas</span><span>NumPy</span><span>Scikit-learn</span
+            ><span>Matplotlib</span>
+          </div>
+        </div>
+      </section>
+      <section id="experience" class="experience container section reveal">
+        <p class="eyebrow">Education</p>
+        <h2>Learning with intent.</h2>
+        <div class="timeline">
+          <p>2023 — 2027</p>
+          <div>
+            <h3>Electronics & Communication Engineering</h3>
+            <p>M.A.M College of Engineering</p>
+            <p>CGPA:8.30</p>
+          </div>
+          <span></span>
+        </div>
+        <div class="timeline">
+          <p>2021 — 2023</p>
+          <div>
+            <h3>Higher Secondary Education</h3>
+            <p>Government Boys Higher Secondary School,Kulithalai</p>
+            <p>Percentage:77.5%</p>
+          </div>
+          <span></span>
+        </div>
+      </section>
+      <section id="education" class="experience container section reveal">
+        <p class="eyebrow">Experience</p>
+        <h2>Learning by doing.</h2>
+        <div class="timeline">
+          <p>June 2026 — June 2026</p>
+          <div>
+            <h3>AI & ML INTERN</h3>
+            <p>Worked on a crop-yield prediction system using TensorFlow and regression-based deep learning models.
+              Developed a machine learning model using historical agricultural data.
+              Preprocessed and analyzed multi-feature datasets to improve model inputs and prediction reliability.
+              Evaluated model performance and worked on refining the model architecture for better accuracy.</p>
+          </div>
+          <span></span>
+        </div>
+        <div class="timeline">
+          <p>1-Week Industrial Training</p>
+          <div>
+            <h3>BSNL · Trichy</h3>
+            <p>Gained practical exposure to telecommunication network infrastructure and large-scale technical operations through on-site industrial training.
+              Observed real-world telecom systems and operational processes.Gained exposure to how large-scale technical infrastructure is managed and maintained.
+              Connected academic concepts with practical industrial operations.</p>
+            
+          </div>
+          <span></span>
+        </div>
+      </section>
+      <section class="building container section reveal">
+      <section class="building container section reveal">
+        <p class="eyebrow">Development</p>
+        <h2>Building, learning,<br />improving.</h2>
+        <p>
+          I share selected work and experiments on GitHub. New projects are
+          always in progress.
+        </p>
+        <a class="text-link" href="https://github.com/rajendhiran45">Visit GitHub <b>↗</b></a>
+      </section>
+      <section id="contact" class="contact">
+        <div class="container reveal">
+          <p class="eyebrow">Let’s connect</p>
+          <h2>Have an idea?<br /><i>Let’s build it.</i></h2>
+          <p>
+            I’m open to software development opportunities, interesting
+            projects, collaborations and learning opportunities.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="rajendhiranece@gmail.com.com"
+              >Email Me <b>→</b></a
+            ><a class="button secondary" href="https://www.linkedin.com/in/rajendhiran/">LinkedIn <b>↗</b></a
+            ><a class="button secondary" href="https://github.com/rajendhiran45">GitHub <b>↗</b></a>
           </div>
         </div>
       </section>
     </main>
-  </div>
-
-  <script src="script.js"></script>
-</body>
+    <footer class="footer container">
+      <span>© 2026 Rajendhiran</span><span>Built with curiosity & code.</span>
+      <div>
+        <a href="github.com/rajendhiran45">GitHub</a><a href="https://www.linkedin.com/in/rajendhiran/">LinkedIn</a
+        ><a href="mailto:rajendhiranece@gmail.com">Email</a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
 </html>
