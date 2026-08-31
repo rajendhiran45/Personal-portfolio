@@ -12,7 +12,7 @@ HTML5
 CSS3
 JAVASCRIPT
 🌐 Live Website
-https://rajendhiran-portfolio.netlify.app/
+https://rajendhiran.netlify.app
 
 📬 Contact
 Email: rajendhiranece@gmail.com
